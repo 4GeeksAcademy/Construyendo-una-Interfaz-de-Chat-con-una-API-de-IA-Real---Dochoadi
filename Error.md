@@ -28,3 +28,14 @@ Formato: **Fecha · Síntoma · Causa raíz · Fix · Prevención**. Añadir arr
 | Chat se vacía al recargar | Guardar antes de hidratar | Flag `hydrated` (ya aplicado) |
 | 429 | Límite plan gratuito | Esperar; mensaje ya mostrado |
 | Key visible en bundle | `NEXT_PUBLIC_` | Solo prototipo; producción → Route Handler |
+
+### 2026-12-02 · Modelo del brief no existe en la cuenta
+- Síntoma: `GET /openai/v1/models` no lista `qwen/qwen3.6-27b`; solo `qwen/qwen3.8-27b`.
+- Causa: Groq renombró/actualizó el modelo Qwen del plan gratuito.
+- Fix: default y `.env` apuntan a `qwen/qwen3.8-27b` (sustituye al del brief).
+
+### 2026-12-02 · "useEffect must not return anything… destroy is not a function"
+- Síntoma: pantalla rota al cargar; consola: `Uncaught TypeError: destroy is not a function`.
+- Causa: `useEffect(() => ref.current?.scrollIntoView(...))` — la flecha de una línea devuelve un valor que React interpreta como cleanup.
+- Fix: cuerpo con llaves `{ ... }` sin `return`.
+- Prevención: en `useEffect` usar siempre bloque `{}`; nunca flecha de expresión.

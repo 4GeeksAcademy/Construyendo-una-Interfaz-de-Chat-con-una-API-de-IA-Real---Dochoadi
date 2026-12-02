@@ -1,7 +1,7 @@
 # SPEC — Habla con la Máquina (chat con Groq)
 
 ## 1. Objetivo
-Prototipo Next.js/React de chat que habla con `qwen/qwen3.6-27b` vía API de Groq usando **`fetch` directo** (sin SDK), haciendo visibles tokens y métricas, y persistiendo la sesión. El diseño visual NO se evalúa; los 8 criterios de `Evaluar.md` son **eliminatorios**.
+Prototipo Next.js/React de chat que habla con `qwen/qwen3.8-27b` vía API de Groq usando **`fetch` directo** (sin SDK), haciendo visibles tokens y métricas, y persistiendo la sesión. El diseño visual NO se evalúa; los 8 criterios de `Evaluar.md` son **eliminatorios**.
 
 ## 2. Alcance
 Dentro: chat, historial completo por petición, loading, errores legibles, panel de tokens acumulados, ≥1 métrica extra, persistencia `localStorage`, botón borrar.

@@ -1,6 +1,6 @@
 # Habla con la Máquina — Chat con Groq
 
-Prototipo Next.js/React que conversa con `qwen/qwen3.6-27b` vía API de Groq (`fetch` directo, sin SDK) y muestra el consumo de tokens y métricas en vivo.
+Prototipo Next.js/React que conversa con `qwen/qwen3.8-27b` vía API de Groq (`fetch` directo, sin SDK) y muestra el consumo de tokens y métricas en vivo.
 
 ## Funcionalidades
 - Chat con historial completo enviado en cada turno (API stateless).

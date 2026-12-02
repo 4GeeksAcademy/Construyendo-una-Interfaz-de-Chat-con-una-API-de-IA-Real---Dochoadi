@@ -33,7 +33,9 @@ export function Chat() {
     else clear(); // conversación vacía = localStorage limpio
   }, [messages, totals, metrics, hydrated]);
 
-  useEffect(() => endRef.current?.scrollIntoView({ behavior: "smooth" }), [messages, loading]);
+  useEffect(() => {
+    endRef.current?.scrollIntoView({ behavior: "smooth" });
+  }, [messages, loading]);
 
   async function send() {
     const text = input.trim();

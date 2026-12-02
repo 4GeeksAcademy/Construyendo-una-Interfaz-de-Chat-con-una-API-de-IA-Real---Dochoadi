@@ -1,7 +1,7 @@
 import type { Message, Metrics, Usage } from "./types";
 
 const URL = "https://api.groq.com/openai/v1/chat/completions";
-export const MODEL = process.env.NEXT_PUBLIC_GROQ_MODEL || "qwen/qwen3.6-27b";
+export const MODEL = process.env.NEXT_PUBLIC_GROQ_MODEL || "qwen/qwen3.8-27b";
 
 export class ChatError extends Error {}
 
